@@ -427,10 +427,6 @@ address,size,name,file,what
 0x002B0B20,44,_sysbitPtr,,"Sony, C library, GCC"
 0x002B0B50,40,malloc,,"Sony, C library, GCC"
 0x002B0B78,16,free,,"Sony, C library, GCC"
-0x002B2250,92,inflateReset,inflate.c,zlib
-0x002B22B0,108,inflateEnd,inflate.c,zlib
-0x002B2320,328,inflateInit2_,inflate.c,zlib
-0x002B2468,1256,inflate,inflate.c,zlib
 0x002B2E58,156,sceVif1PkCloseGifTag,,"Sony, C library, GCC"
 0x002B2EF8,148,sceGsSyncV,,"Sony, C library, GCC"
 0x002B3270,44,sceVuCheckBusy,,"Sony, C library, GCC"
@@ -516,17 +512,8 @@ address,size,name,file,what
 0x002BE340,12,_defRestartDMA,,"Sony, C library, GCC"
 0x002BE350,96,__muldi3,,"Sony, C library, GCC"
 0x002BE3B0,44,sceVif1PkCloseDirectCode,,"Sony, C library, GCC"
-0x002BF0F0,176,inflate_blocks_reset,infblock.c,zlib
-0x002BF1A0,228,inflate_blocks_new,infblock.c,zlib
-0x002BF288,3276,inflate_blocks,infblock.c,zlib
-0x002BFF58,104,inflate_blocks_free,infblock.c,zlib
-0x002BFFC0,16,inflate_blocks_sync_point,infblock.c,zlib
 0x002C0650,1740,__divdi3,,"Sony, C library, GCC"
-0x002C0D20,404,adler32,adler32.c,zlib
 0x002C0EB4,224,memchr,,"Sony, C library, GCC"
-0x002C0F98,12,zlibVersion,zutil.c,zlib
-0x002C0FA8,96,zcalloc,zutil.c,zlib
-0x002C1008,40,zcfree,zutil.c,zlib
 0x002C1030,12,sceResetttyinit,,"Sony, C library, GCC"
 0x002C1040,64,VSync,,"Sony, C library, GCC"
 0x002C1080,96,VSync2,,"Sony, C library, GCC"
@@ -560,7 +547,6 @@ address,size,name,file,what
 0x002C4C68,340,_csc_storeRefImage,,"Sony, C library, GCC"
 0x002C4DC0,164,_sceSDC,,"Sony, C library, GCC"
 0x002C4E68,116,SyncDCache,,"Sony, C library, GCC"
-0x002C4EE0,8,tr_static_init,trees.c,zlib
 0x002C4EE8,796,_free_r,,"Sony, C library, GCC"
 0x002C5208,364,_malloc_trim_r,,"Sony, C library, GCC"
 0x002C5378,236,__fixunsdfdi,,"Sony, C library, GCC"
@@ -610,16 +596,8 @@ address,size,name,file,what
 0x002CA450,128,__swrite,,"Sony, C library, GCC"
 0x002CA4D0,104,__sseek,,"Sony, C library, GCC"
 0x002CA538,32,__sclose,,"Sony, C library, GCC"
-0x002CA558,112,inflate_codes_new,infcodes.c,zlib
-0x002CA5C8,2156,inflate_codes,infcodes.c,zlib
-0x002CAE38,40,inflate_codes_free,infcodes.c,zlib
 0x002CB0C0,92,_kill_r,,"Sony, C library, GCC"
 0x002CB120,28,_getpid_r,,"Sony, C library, GCC"
-0x002CB140,1600,huft_build,inftrees.c,zlib
-0x002CB780,256,inflate_trees_bits,inftrees.c,zlib
-0x002CB880,496,inflate_trees_dynamic,inftrees.c,zlib
-0x002CBA70,56,inflate_trees_fixed,inftrees.c,zlib
-0x002CBAA8,384,inflate_flush,infutil.c,zlib
 0x002CBC28,36,QueueInit,,"Sony, C library, GCC"
 0x002CBC50,60,QueuePeekWriteDone,,"Sony, C library, GCC"
 0x002CBC90,60,QueuePeekReadDone,,"Sony, C library, GCC"
@@ -634,7 +612,6 @@ address,size,name,file,what
 0x002CDB50,96,_write_r,,"Sony, C library, GCC"
 0x002CDBB0,188,_calloc_r,,"Sony, C library, GCC"
 0x002CDC70,96,_lseek_r,,"Sony, C library, GCC"
-0x002CDCD0,1180,inflate_fast,inffast.c,zlib
 0x002CE170,96,_read_r,,"Sony, C library, GCC"
 0x002CE1D0,92,_fstat_r,,"Sony, C library, GCC"
 0x002CE230,88,_close_r,,"Sony, C library, GCC"
